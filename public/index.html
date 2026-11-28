@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample payments</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Sample payments</h1>
+    <p class="lead">A one-time purchase and a subscription, paid through Stripe Checkout in test mode.</p>
+    <div id="canceled" class="notice" hidden>Checkout was canceled. Nothing was charged.</div>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Starter kit</h2>
+        <div class="price">$25 <span>one time</span></div>
+        <p>A sample one-time purchase.</p>
+        <button data-lookup-key="starter_kit_one_time">Buy now</button>
+      </section>
+      <section class="card">
+        <h2>Pro monthly</h2>
+        <div class="price">$10 <span>per month</span></div>
+        <p>A sample subscription, billed monthly. Cancel any time.</p>
+        <button data-lookup-key="pro_monthly">Subscribe monthly</button>
+      </section>
+      <section class="card">
+        <h2>Pro yearly</h2>
+        <div class="price">$100 <span>per year</span></div>
+        <p>The same plan billed yearly: two months free.</p>
+        <button data-lookup-key="pro_yearly">Subscribe yearly</button>
+      </section>
+    </div>
+    <p id="error" class="error" role="alert"></p>
+
+    <footer>Test mode: pay with card 4242 4242 4242 4242, any future date, any CVC.</footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
