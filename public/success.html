@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thanks for your order</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Thank you!</h1>
+    <p class="lead">Your payment went through. A receipt is on its way by email.</p>
+    <section class="card" style="max-width: 420px">
+      <h2>Manage billing</h2>
+      <p>Update your card, switch plans, cancel, or download invoices in the Stripe customer portal.</p>
+      <button id="portal">Open billing portal</button>
+    </section>
+    <p id="error" class="error" role="alert"></p>
+    <footer><a href="/">Back to the shop</a></footer>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
